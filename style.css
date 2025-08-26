@@ -1,0 +1,29 @@
+ul1{
+    list-style-type: none;
+    display: flex;
+    gap: 20px;
+    cursor: pointer;
+    background-color:black;
+    color: white;
+    justify-content: end;
+    padding: 10px;
+}
+li:hover{
+    color: greenyellow;
+}
+ul2{
+    display: flex;
+    gap: 20px;
+    justify-content: end;
+
+}
+.two{
+    display: flex;
+    list-style: none;
+    align-items: center;
+    background-color: white;
+    justify-content: space-between;
+}
+ul2{
+    align-items: end;
+}
